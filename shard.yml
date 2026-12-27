@@ -1,0 +1,7 @@
+name: ara5379
+version: 1.0.0
+description: ARA 5379 Curator Decision Making mind agent (Crystal core, trilingual, local-first)
+authors:
+  - Allyson
+crystal: '>= 1.10.0'
+license: MIT
